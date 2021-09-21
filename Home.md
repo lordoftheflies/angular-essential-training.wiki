@@ -4,6 +4,14 @@ Welcome to the angular-essential-training wiki!
 
 [[Why use Angular?]]
 
+[[What you should know]]
+
+[[Using the excercise files]]
+
+[[Basics of Typescript]]
+
+[[Course overview]]
+
 ## Architecture overview
 
 ## Components

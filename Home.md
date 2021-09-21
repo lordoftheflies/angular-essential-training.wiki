@@ -6,7 +6,7 @@ Welcome to the angular-essential-training wiki!
 
 [[What you should know]]
 
-[[Using the excercise files]]
+[[Using the exercise files]]
 
 [[Basics of Typescript]]
 

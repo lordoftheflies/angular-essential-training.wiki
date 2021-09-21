@@ -30,6 +30,8 @@ Welcome to the angular-essential-training wiki!
 
 [[NgModule and the root module]]
 
+[[Component metadata]]
+
 [[Bootstrapping the module for the browser]]
 
 [[The component selector]]

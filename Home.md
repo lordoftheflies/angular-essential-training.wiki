@@ -2,7 +2,7 @@ Welcome to the angular-essential-training wiki!
 
 ## Introduction
 
-
+[[Why use Angular?]]
 
 ## Architecture overview
 
